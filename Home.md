@@ -1,3 +1,3 @@
 # Model - UML
 
-![](/assets/img/nbno_model.png)
+![](wiki/assets/img/nbno_model.png)
